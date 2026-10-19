@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowUpRight, ChefHat, MessageCircle, Search } from "lucide-react";
 import { RESTAURANT } from "../config/restaurant";
 import { categories } from "../data/menu";
@@ -32,11 +32,11 @@ function MenuPage() {
         <span className="utility-message">Boa comida. Boa companhia. Bons momentos.</span>
       </div>
       <header className="site-header menu-page-header">
-        <a className="brand" href="/" aria-label="SULEIMAN — página inicial">
+        <Link className="brand" to="/" aria-label="SULEIMAN — página inicial">
           <span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span>
-        </a>
-        <a className="menu-back-link" href="/"><ArrowLeft size={16} /> Voltar ao início</a>
-        <a className="nav-reservation" href="/pedidos"><MessageCircle size={16} /> Pedir comida</a>
+        </Link>
+        <Link className="menu-back-link" to="/"><ArrowLeft size={16} /> Voltar ao início</Link>
+        <Link className="nav-reservation" to="/pedidos"><MessageCircle size={16} /> Pedir comida</Link>
       </header>
       <main>
         <section className="menu-page-hero">
@@ -79,12 +79,12 @@ function MenuPage() {
               {filtered.length === 0 && <div className="menu-empty"><Search size={24} /><h3>Não encontrámos esse prato.</h3><p>Tente outra pesquisa ou selecione outra categoria.</p><button className="button button--dark" onClick={() => { setQuery(""); setActive("todos"); }} type="button">Ver menu completo</button></div>}
             </div>
             <p className="menu-final-note">Os preços e a disponibilidade podem ser confirmados diretamente com o restaurante.</p>
-            <div className="menu-order-cta"><div><span>JÁ ESCOLHEU?</span><h3>Vamos preparar o seu próximo momento.</h3><p>Contacte a equipa SULEIMAN para esclarecer dúvidas e confirmar o seu pedido.</p></div><a className="button button--gold" href="/pedidos">Fazer pedido <ArrowUpRight size={17} /></a></div>
+            <div className="menu-order-cta"><div><span>JÁ ESCOLHEU?</span><h3>Vamos preparar o seu próximo momento.</h3><p>Contacte a equipa SULEIMAN para esclarecer dúvidas e confirmar o seu pedido.</p></div><Link className="button button--gold" to="/pedidos">Fazer pedido <ArrowUpRight size={17} /></Link></div>
           </div>
         </section>
       </main>
-      <a className="whatsapp-float" href="/pedidos" aria-label="Fazer pedido no SULEIMAN"><span className="whatsapp-float-label">Fale connosco</span><MessageCircle size={25} aria-hidden="true" /></a>
-      <footer className="site-footer"><div className="page-container footer-main"><a className="brand brand--footer" href="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></a><p>À mesa, os melhores momentos ganham sabor.</p><a className="footer-back-top" href="/">Página inicial <ArrowUpRight size={15} /></a></div><div className="page-container footer-bottom"><span>© {new Date().getFullYear()} SULEIMAN. Todos os direitos reservados.</span><span>{RESTAURANT.locationLabel}</span></div></footer>
+      <Link className="whatsapp-float" to="/pedidos" aria-label="Fazer pedido no SULEIMAN"><span className="whatsapp-float-label">Fale connosco</span><MessageCircle size={25} aria-hidden="true" /></Link>
+      <footer className="site-footer"><div className="page-container footer-main"><Link className="brand brand--footer" to="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></Link><p>À mesa, os melhores momentos ganham sabor.</p><Link className="footer-back-top" to="/">Página inicial <ArrowUpRight size={15} /></Link></div><div className="page-container footer-bottom"><span>© {new Date().getFullYear()} SULEIMAN. Todos os direitos reservados.</span><span>{RESTAURANT.locationLabel}</span></div></footer>
     </div>
   );
 }
