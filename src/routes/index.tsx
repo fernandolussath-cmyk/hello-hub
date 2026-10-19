@@ -9,7 +9,6 @@ import {
   MapPin,
   Menu as MenuIcon,
   Sparkles,
-  UtensilsCrossed,
   Users,
   X,
 } from "lucide-react";
