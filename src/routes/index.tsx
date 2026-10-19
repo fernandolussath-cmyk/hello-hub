@@ -134,6 +134,7 @@ function Index() {
           <a href="#inicio" onClick={closeMobileMenu}>Início</a>
           <a href="#historia" onClick={closeMobileMenu}>A nossa essência</a>
           <a href="/menu" onClick={closeMobileMenu}>Menu</a>
+          <a href="/pedidos" onClick={closeMobileMenu}>Pedir comida</a>
           <a href="#experiencia" onClick={closeMobileMenu}>Experiência</a>
           <a href="#contactos" onClick={closeMobileMenu}>Contactos</a>
           <a className="nav-reservation" href="/reservas" onClick={closeMobileMenu}>
