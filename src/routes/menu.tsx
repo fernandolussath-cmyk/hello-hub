@@ -14,7 +14,6 @@ export const Route = createFileRoute("/menu")({
 });
 
 import { categories } from "../data/menu";
-import type { MenuItem } from "../data/menu";
 
 function MenuPage() {
   const [query, setQuery] = useState("");
