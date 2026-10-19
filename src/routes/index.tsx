@@ -19,20 +19,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-type DishCategory = "Pratos principais" | "Grelhados" | "Acompanhamentos" | "Bebidas";
-
-type Dish = {
-  name: string;
-  category: DishCategory;
-  description: string;
-  image: string;
-  alt: string;
-  featured?: boolean;
-};
-
-const categories = ["Todos", "Pratos principais", "Grelhados", "Acompanhamentos", "Bebidas"] as const;
-
-const dishes: Dish[] = [
+const galleryImages = [
   {
     name: "Grelhado da Casa",
     category: "Grelhados",
@@ -98,7 +85,6 @@ const galleryImages = [
 ];
 
 function Index() {
-  const [activeCategory, setActiveCategory] = useState<(typeof categories)[number]>("Todos");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [reservationStatus, setReservationStatus] = useState("");
 
@@ -106,11 +92,6 @@ function Index() {
   const minDate = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
     .toISOString()
     .slice(0, 10);
-
-  const filteredDishes =
-    activeCategory === "Todos"
-      ? dishes
-      : dishes.filter((dish) => dish.category === activeCategory);
 
   const closeMobileMenu = () => setMobileMenuOpen(false);
 
