@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, MessageCircle, MapPin } from "lucide-react";
 import { RESTAURANT } from "../config/restaurant";
 
@@ -35,9 +35,9 @@ function ReservationsPage() {
   return <div className="site-shell workflow-page">
     <div className="utility-bar"><span className="utility-location"><MapPin size={14}/>{RESTAURANT.locationLabel}</span><span className="utility-message">Boa comida. Boa companhia. Bons momentos.</span></div>
     <header className="site-header menu-page-header">
-      <a className="brand" href="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></a>
-      <a className="menu-back-link" href="/"><ArrowLeft size={16}/> Voltar ao início</a>
-      <a className="nav-reservation" href="/menu">Ver menu</a>
+      <Link className="brand" to="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></Link>
+      <Link className="menu-back-link" to="/"><ArrowLeft size={16}/> Voltar ao início</Link>
+      <Link className="nav-reservation" to="/menu">Ver menu</Link>
     </header>
     <main>
       <section className="menu-page-hero"><div className="page-container menu-page-hero-inner">
@@ -47,7 +47,7 @@ function ReservationsPage() {
         <div className="menu-page-location"><MapPin size={17}/> {RESTAURANT.address}</div>
       </div></section>
       <section className="workflow-section"><div className="page-container workflow-grid">
-        <div className="workflow-intro"><p className="eyebrow"><span/> UMA EXPERIÊNCIA À SUA MEDIDA</p><h2>Prepare a visita<br/><em>com tranquilidade.</em></h2><p>Preencha o formulário e envie o pedido pelo WhatsApp. A reserva só fica confirmada depois de receber a resposta do restaurante.</p><a className="text-link" href="/pedidos">Prefere pedir comida? Faça a sua encomenda <ArrowRight size={16}/></a></div>
+        <div className="workflow-intro"><p className="eyebrow"><span/> UMA EXPERIÊNCIA À SUA MEDIDA</p><h2>Prepare a visita<br/><em>com tranquilidade.</em></h2><p>Preencha o formulário e envie o pedido pelo WhatsApp. A reserva só fica confirmada depois de receber a resposta do restaurante.</p><Link className="text-link" to="/pedidos">Prefere pedir comida? Faça a sua encomenda <ArrowRight size={16}/></Link></div>
         <form className="reservation-form workflow-form" onSubmit={submit}>
           <div className="form-heading"><span>RESERVAS</span><h3>Solicitar uma mesa</h3><p>Todos os campos assinalados são necessários.</p></div>
           <div className="form-grid">
@@ -64,6 +64,6 @@ function ReservationsPage() {
         </form>
       </div></section>
     </main>
-    <footer className="site-footer"><div className="page-container footer-main"><a className="brand brand--footer" href="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></a><p>À mesa, os melhores momentos ganham sabor.</p><a className="footer-back-top" href="/menu">Ver menu <ArrowRight size={15}/></a></div><div className="page-container footer-bottom"><span>© {new Date().getFullYear()} SULEIMAN. Todos os direitos reservados.</span><span>{RESTAURANT.locationLabel}</span></div></footer>
+    <footer className="site-footer"><div className="page-container footer-main"><Link className="brand brand--footer" to="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></Link><p>À mesa, os melhores momentos ganham sabor.</p><Link className="footer-back-top" to="/menu">Ver menu <ArrowRight size={15}/></Link></div><div className="page-container footer-bottom"><span>© {new Date().getFullYear()} SULEIMAN. Todos os direitos reservados.</span><span>{RESTAURANT.locationLabel}</span></div></footer>
   </div>;
 }
