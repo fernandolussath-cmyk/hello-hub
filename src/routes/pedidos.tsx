@@ -1,6 +1,6 @@
 import { useMemo, useState, type FormEvent } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Minus, Plus, ShoppingBag, Trash2, MessageCircle, MapPin } from "lucide-react";
+import { ArrowLeft, ArrowRight, Minus, Plus, ShoppingBag, Trash2, MessageCircle } from "lucide-react";
 import { RESTAURANT } from "../config/restaurant";
 import { categories } from "../data/menu";
 
