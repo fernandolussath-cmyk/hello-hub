@@ -21,53 +21,6 @@ export const Route = createFileRoute("/")({
 
 const galleryImages = [
   {
-    name: "Grelhado da Casa",
-    category: "Grelhados",
-    description: "Grelhado no ponto, com acompanhamentos cheios de sabor.",
-    image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85",
-    alt: "Carne grelhada servida com ervas e acompanhamentos",
-    featured: true,
-  },
-  {
-    name: "Peixe do Dia",
-    category: "Pratos principais",
-    description: "Uma sugestão delicada para quem prefere sabores do mar.",
-    image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85",
-    alt: "Prato de peixe preparado com ervas e legumes",
-    featured: true,
-  },
-  {
-    name: "Frango Dourado",
-    category: "Pratos principais",
-    description: "Frango assado, dourado por fora e suculento por dentro.",
-    image: "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1000&q=85",
-    alt: "Frango assado servido num prato",
-  },
-  {
-    name: "Arroz Aromático",
-    category: "Acompanhamentos",
-    description: "Um acompanhamento versátil para completar a refeição.",
-    image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
-    alt: "Arroz preparado com legumes e ervas",
-  },
-  {
-    name: "Verdes da Estação",
-    category: "Acompanhamentos",
-    description: "Legumes e folhas para uma opção leve e colorida.",
-    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
-    alt: "Salada fresca com legumes variados",
-  },
-  {
-    name: "Sabor Natural",
-    category: "Bebidas",
-    description: "Uma pausa refrescante para acompanhar bons momentos.",
-    image: "https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=1000&q=85",
-    alt: "Bebida fresca servida num copo",
-  },
-];
-
-const galleryImages = [
-  {
     src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85",
     alt: "Mesa preparada num ambiente de restaurante acolhedor",
     className: "gallery-image gallery-image--large",
