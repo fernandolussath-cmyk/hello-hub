@@ -2,6 +2,7 @@ import { useState, type FormEvent } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import {
   ArrowDownRight,
+  MessageCircle,
   ArrowRight,
   ArrowUpRight,
   ChefHat,
@@ -198,7 +199,7 @@ function Index() {
         >
           <a href="#inicio" onClick={closeMobileMenu}>Início</a>
           <a href="#historia" onClick={closeMobileMenu}>A nossa essência</a>
-          <a href="#menu" onClick={closeMobileMenu}>Menu</a>
+          <a href="/menu" onClick={closeMobileMenu}>Menu</a>
           <a href="#experiencia" onClick={closeMobileMenu}>Experiência</a>
           <a href="#contactos" onClick={closeMobileMenu}>Contactos</a>
           <a className="nav-reservation" href="#reservas" onClick={closeMobileMenu}>
@@ -223,7 +224,7 @@ function Index() {
               Um convite a saborear com calma, partilhar histórias e transformar uma refeição num bom momento.
             </p>
             <div className="hero-actions">
-              <a className="button button--gold" href="#menu">
+              <a className="button button--gold" href="/menu">
                 Explorar o menu <ArrowRight size={17} aria-hidden="true" />
               </a>
               <a className="button button--outline-light" href="#reservas">
@@ -271,55 +272,17 @@ function Index() {
           </div>
         </section>
 
-        <section className="menu-section section-pad" id="menu">
-          <div className="page-container">
-            <div className="section-heading section-heading--center">
-              <p className="eyebrow"><span /> SABORES À MESA <span /></p>
-              <h2>Escolha o seu próximo<br /><em>favorito.</em></h2>
-              <p className="section-intro">
-                Ideias de sabores para abrir o apetite e inspirar o próximo encontro.
-              </p>
+        <section className="home-menu-teaser section-pad" aria-labelledby="menu-teaser-title">
+          <div className="page-container home-menu-teaser-grid">
+            <div>
+              <p className="eyebrow"><span /> O NOSSO CARDÁPIO</p>
+              <h2 id="menu-teaser-title">Sabores para<br /><em>todos os apetites.</em></h2>
+              <p>Dos hambúrgueres e grelhados às pizzas, pratos tradicionais, sandes e sobremesas: descubra o menu SULEIMAN e consulte os preços.</p>
+              <a className="button button--dark" href="/menu">Ver menu completo <ArrowRight size={17} aria-hidden="true" /></a>
             </div>
-
-            <div className="menu-filters" role="group" aria-label="Filtrar sugestões por categoria">
-              {categories.map((category) => (
-                <button
-                  className={"filter-button" + (activeCategory === category ? " filter-button--active" : "")}
-                  key={category}
-                  type="button"
-                  aria-pressed={activeCategory === category}
-                  onClick={() => setActiveCategory(category)}
-                >
-                  {category}
-                </button>
-              ))}
-            </div>
-
-            <div className="dish-grid" aria-live="polite">
-              {filteredDishes.map((dish, index) => (
-                <article className="dish-card" key={dish.name} style={{ animationDelay: (index * 55) + "ms" }}>
-                  <div className="dish-image-wrap">
-                    <img className="dish-image" src={dish.image} alt={dish.alt} loading="lazy" />
-                    {dish.featured && <span className="dish-label">Sugestão em destaque</span>}
-                    <span className="dish-number">{String(index + 1).padStart(2, "0")}</span>
-                  </div>
-                  <div className="dish-info">
-                    <div className="dish-meta">{dish.category}</div>
-                    <h3>{dish.name}</h3>
-                    <p>{dish.description}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
-
-            <p className="menu-disclaimer">
-              Esta seleção é ilustrativa. Os pratos disponíveis e os respetivos preços devem ser confirmados diretamente com o restaurante.
-            </p>
-            <div className="menu-bottom-cta">
-              <span>Tem algo especial em mente?</span>
-              <a className="text-link" href="#reservas">
-                Fale connosco sobre a sua visita <ArrowRight size={16} aria-hidden="true" />
-              </a>
+            <div className="home-menu-teaser-art">
+              <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Seleção de pratos preparados para partilhar" loading="lazy" />
+              <span>Feito para partilhar</span>
             </div>
           </div>
         </section>
@@ -490,6 +453,10 @@ function Index() {
         </section>
       </main>
 
+      <a className="whatsapp-float" href="https://wa.me/244931243054?text=Ol%C3%A1%2C%20SULEIMAN!%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es%2C%20por%20favor." target="_blank" rel="noreferrer" aria-label="Contactar o SULEIMAN pelo WhatsApp">
+        <span className="whatsapp-float-label">Fale connosco</span>
+        <MessageCircle size={25} aria-hidden="true" />
+      </a>
       <footer className="site-footer">
         <div className="page-container footer-main">
           <a className="brand brand--footer" href="#inicio" aria-label="SULEIMAN — voltar ao início">
