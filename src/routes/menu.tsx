@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowLeft, ArrowUpRight, ChefHat, MessageCircle, Search } from "lucide-react";
 import { RESTAURANT } from "../config/restaurant";
+import { categories } from "../data/menu";
 
 export const Route = createFileRoute("/menu")({
   head: () => ({
@@ -12,8 +13,6 @@ export const Route = createFileRoute("/menu")({
   }),
   component: MenuPage,
 });
-
-import { categories } from "../data/menu";
 
 function MenuPage() {
   const [query, setQuery] = useState("");
