@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowDownRight,
   MessageCircle,
@@ -78,13 +78,13 @@ function Index() {
         >
           <a href="#inicio" onClick={closeMobileMenu}>Início</a>
           <a href="#historia" onClick={closeMobileMenu}>A nossa essência</a>
-          <a href="/menu" onClick={closeMobileMenu}>Menu</a>
-          <a href="/pedidos" onClick={closeMobileMenu}>Pedir comida</a>
+          <Link to="/menu" onClick={closeMobileMenu}>Menu</Link>
+          <Link to="/pedidos" onClick={closeMobileMenu}>Pedir comida</Link>
           <a href="#experiencia" onClick={closeMobileMenu}>Experiência</a>
           <a href="#contactos" onClick={closeMobileMenu}>Contactos</a>
-          <a className="nav-reservation" href="/reservas" onClick={closeMobileMenu}>
+          <Link className="nav-reservation" to="/reservas" onClick={closeMobileMenu}>
             Reservar mesa <ArrowUpRight size={15} aria-hidden="true" />
-          </a>
+          </Link>
         </nav>
       </header>
 
@@ -104,12 +104,12 @@ function Index() {
               Um convite a saborear com calma, partilhar histórias e transformar uma refeição num bom momento.
             </p>
             <div className="hero-actions">
-              <a className="button button--gold" href="/menu">
+              <Link className="button button--gold" to="/menu">
                 Explorar o menu <ArrowRight size={17} aria-hidden="true" />
-              </a>
-              <a className="button button--outline-light" href="/reservas">
+              </Link>
+              <Link className="button button--outline-light" to="/reservas">
                 Reservar mesa
-              </a>
+              </Link>
             </div>
             <div className="hero-location">
               <span className="hero-location-line" />
@@ -158,7 +158,7 @@ function Index() {
               <p className="eyebrow"><span /> O NOSSO CARDÁPIO</p>
               <h2 id="menu-teaser-title">Sabores para<br /><em>todos os apetites.</em></h2>
               <p>Dos hambúrgueres e grelhados às pizzas, pratos tradicionais, sandes e sobremesas: descubra o menu SULEIMAN e consulte os preços.</p>
-              <div className="home-cta-row"><a className="button button--dark" href="/menu">Ver menu completo <ArrowRight size={17} aria-hidden="true" /></a><a className="button button--gold" href="/pedidos">Pedir comida <ArrowRight size={17} aria-hidden="true" /></a></div>
+              <div className="home-cta-row"><Link className="button button--dark" to="/menu">Ver menu completo <ArrowRight size={17} aria-hidden="true" /></Link><Link className="button button--gold" to="/pedidos">Pedir comida <ArrowRight size={17} aria-hidden="true" /></Link></div>
             </div>
             <div className="home-menu-teaser-art">
               <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Seleção de pratos preparados para partilhar" loading="lazy" />
@@ -202,9 +202,9 @@ function Index() {
                   <div><h3>Momentos para partilhar</h3><p>Uma boa mesa é sempre melhor quando estamos juntos.</p></div>
                 </div>
               </div>
-              <a className="button button--gold" href="/reservas">
+              <Link className="button button--gold" to="/reservas">
                 Planeie a sua visita <ArrowRight size={17} aria-hidden="true" />
-              </a>
+              </Link>
             </div>
           </div>
         </section>
