@@ -1,5 +1,5 @@
 import { useMemo, useState, type FormEvent } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Minus, Plus, ShoppingBag, Trash2, MessageCircle } from "lucide-react";
 import { RESTAURANT } from "../config/restaurant";
 import { categories } from "../data/menu";
@@ -67,9 +67,9 @@ function OrdersPage() {
   return <div className="site-shell workflow-page">
     <div className="utility-bar"><span className="utility-location"><MapPin size={14}/>{RESTAURANT.locationLabel}</span><span className="utility-message">Escolha em casa. Saboreie onde preferir.</span></div>
     <header className="site-header menu-page-header">
-      <a className="brand" href="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></a>
-      <a className="menu-back-link" href="/"><ArrowLeft size={16}/> Início</a>
-      <a className="nav-reservation" href="/reservas">Reservar mesa</a>
+      <Link className="brand" to="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></Link>
+      <Link className="menu-back-link" to="/"><ArrowLeft size={16}/> Início</Link>
+      <Link className="nav-reservation" to="/reservas">Reservar mesa</Link>
     </header>
     <main>
       <section className="menu-page-hero"><div className="page-container menu-page-hero-inner">
@@ -95,7 +95,7 @@ function OrdersPage() {
             {!cart.length?<div className="cart-empty"><ShoppingBag size={28}/><p>Ainda não adicionou produtos.</p><small>Escolha um prato e toque em “Adicionar”.</small></div>:<div className="cart-lines">{cart.map(line=><div className="cart-line" key={line.id}><div><strong>{line.name}</strong><span>{money(line.unitPrice)} / unidade</span><b>{money(line.unitPrice*line.quantity)}</b></div><div className="cart-qty"><button type="button" onClick={()=>changeQty(line.id,-1)} aria-label="Diminuir quantidade"><Minus size={14}/></button><span>{line.quantity}</span><button type="button" onClick={()=>changeQty(line.id,1)} aria-label="Aumentar quantidade"><Plus size={14}/></button><button type="button" onClick={()=>setCart(old=>old.filter(x=>x.id!==line.id))} aria-label="Remover produto"><Trash2 size={14}/></button></div></div>)}</div>}
             <div className="cart-total"><span>Subtotal dos produtos</span><strong>{money(total)}</strong></div><p className="cart-delivery-note">A taxa de entrega, se aplicável, será confirmada pelo restaurante.</p>
             <button className="button button--dark cart-checkout-button" type="button" disabled={!cart.length} onClick={()=>{setShowCheckout(true);setStatus("");}}>Continuar pedido <ArrowRight size={17}/></button>
-            <a className="cart-back-menu" href="/menu">Ver menu completo</a>
+            <Link className="cart-back-menu" to="/menu">Ver menu completo</Link>
           </aside>
         </div>
       </div></section>
@@ -115,6 +115,6 @@ function OrdersPage() {
         </form></div></section>}
     </main>
     <a className="whatsapp-float" href={"https://wa.me/"+RESTAURANT.whatsappNumber+"?text="+encodeURIComponent("Olá, SULEIMAN! Gostaria de fazer um pedido.")} target="_blank" rel="noreferrer" aria-label="Contactar SULEIMAN pelo WhatsApp"><span className="whatsapp-float-label">Fale connosco</span><MessageCircle size={25}/></a>
-    <footer className="site-footer"><div className="page-container footer-main"><a className="brand brand--footer" href="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></a><p>À mesa, os melhores momentos ganham sabor.</p><a className="footer-back-top" href="/reservas">Reservar mesa <ArrowRight size={15}/></a></div><div className="page-container footer-bottom"><span>© {new Date().getFullYear()} SULEIMAN. Todos os direitos reservados.</span><span>{RESTAURANT.locationLabel}</span></div></footer>
+    <footer className="site-footer"><div className="page-container footer-main"><Link className="brand brand--footer" to="/"><span className="brand-mark">S</span><span className="brand-copy"><strong>SULEIMAN</strong><small>RESTAURANTE</small></span></Link><p>À mesa, os melhores momentos ganham sabor.</p><Link className="footer-back-top" to="/reservas">Reservar mesa <ArrowRight size={15}/></Link></div><div className="page-container footer-bottom"><span>© {new Date().getFullYear()} SULEIMAN. Todos os direitos reservados.</span><span>{RESTAURANT.locationLabel}</span></div></footer>
   </div>;
 }
