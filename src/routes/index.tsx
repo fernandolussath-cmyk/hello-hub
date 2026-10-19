@@ -91,7 +91,7 @@ const galleryImages = [
     className: "gallery-image",
   },
   {
-    src: "https://images.unsplash.com/photo-150467 casi?auto=format&fit=crop&w=900&q=85",
+    src: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85",
     alt: "Mesa com pratos preparados para partilhar",
     className: "gallery-image",
   },
