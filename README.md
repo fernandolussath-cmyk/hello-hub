@@ -1,24 +1,49 @@
-# Hello Hub
+# SULEIMAN — Restaurante
 
-Oi
+Website de apresentação do restaurante **SULEIMAN**, localizado na Rua Sagrada Esperança, Cuito, Bié, Angola.
 
-This project was built with [Lovable](https://lovable.dev).
+## O site inclui
 
-## Build with Lovable
+- Página responsiva com identidade visual editorial e navegação adaptada a telemóveis.
+- Secções de apresentação, sugestões de menu, experiência, galeria, reservas e localização.
+- Filtros de categoria no menu.
+- Formulário de pedido de reserva com validação dos campos.
+- Ligação para localização através do Google Maps.
+- Metadados SEO e Open Graph em português.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/1ab11c88-37bd-479a-942c-c6d0904f8142).
+## Configuração antes da publicação final
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+As informações do restaurante estão centralizadas em `src/config/restaurant.ts`.
 
-## Development
+- Confirmar a morada exata.
+- Adicionar o número oficial de WhatsApp em formato internacional, sem espaços, no campo `whatsappNumber`. Enquanto estiver vazio, o formulário informa o visitante de que o envio ainda não está configurado.
+- Substituir as sugestões ilustrativas do menu pelos pratos reais, preços e disponibilidade confirmados.
+- Substituir as fotografias ilustrativas por fotografias autorizadas do restaurante e dos seus pratos.
+- Confirmar o horário de funcionamento e adicionar os contactos oficiais.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+O formulário não armazena dados nem confirma automaticamente uma reserva. Quando o contacto de WhatsApp estiver configurado, prepara uma mensagem com os dados introduzidos para o visitante a enviar ao restaurante.
+
+## Desenvolvimento local
+
+Requisitos: Node.js e Bun (ou npm).
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+git clone https://github.com/fernandolussath-cmyk/hello-hub.git
+cd hello-hub
+bun install
+bun run dev
 ```
+
+Para validar a compilação:
+
+```sh
+bun run build
+```
+
+## Tecnologias
+
+- React
+- TypeScript
+- TanStack Start / TanStack Router
+- Tailwind CSS 4
+- lucide-react
