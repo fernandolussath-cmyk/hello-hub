@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SULEIMAN">
+  <rect width="64" height="64" rx="4" fill="#172b22"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#c8a96b" stroke-width="1.25"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="43" font-style="italic" fill="#e1cc99">S</text>
+</svg>
