@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import {
   ArrowDownRight,
@@ -39,62 +39,7 @@ const galleryImages = [
 
 function Index() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [reservationStatus, setReservationStatus] = useState("");
-
-  const today = new Date();
-  const minDate = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
-    .toISOString()
-    .slice(0, 10);
-
   const closeMobileMenu = () => setMobileMenuOpen(false);
-
-  const handleReservation = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    setReservationStatus("");
-
-    const form = event.currentTarget;
-    if (!form.reportValidity()) return;
-
-    const formData = new FormData(form);
-    const name = String(formData.get("name") ?? "").trim();
-    const phone = String(formData.get("phone") ?? "").trim();
-    const date = String(formData.get("date") ?? "");
-    const time = String(formData.get("time") ?? "");
-    const people = String(formData.get("people") ?? "");
-    const note = String(formData.get("note") ?? "").trim();
-
-    if (!RESTAURANT.whatsappNumber.trim()) {
-      setReservationStatus(
-        "O pedido está preenchido, mas ainda não pode ser enviado. O restaurante precisa de configurar o seu número oficial de WhatsApp para receber reservas."
-      );
-      return;
-    }
-
-    const message = [
-      "Olá, " + RESTAURANT.name + "! Gostaria de solicitar uma reserva.",
-      "",
-      "Nome: " + name,
-      "Telefone: " + phone,
-      "Data: " + date,
-      "Hora: " + time,
-      "Número de pessoas: " + people,
-      note ? "Observações: " + note : "",
-      "",
-      "Pedido enviado através do site.",
-    ]
-      .filter(Boolean)
-      .join("\n");
-
-    const number = RESTAURANT.whatsappNumber.replace(/\D/g, "");
-    window.open(
-      "https://wa.me/" + number + "?text=" + encodeURIComponent(message),
-      "_blank",
-      "noopener,noreferrer"
-    );
-    setReservationStatus(
-      "O WhatsApp foi aberto com os dados do pedido. A reserva só fica confirmada após resposta do restaurante."
-    );
-  };
 
   return (
     <div className="site-shell">
@@ -283,81 +228,6 @@ function Index() {
               ))}
             </div>
             <p className="gallery-disclaimer">Imagens ilustrativas de gastronomia e ambientes de restauração.</p>
-          </div>
-        </section>
-
-        <section className="reservation-section section-pad" id="reservas">
-          <div className="page-container reservation-layout">
-            <div className="reservation-copy">
-              <p className="eyebrow eyebrow--light"><span /> A SUA MESA ESPERA POR SI</p>
-              <h2>Vamos preparar<br />o seu <em>momento?</em></h2>
-              <p>
-                Preencha os seus dados para preparar um pedido de reserva.
-                A disponibilidade deverá ser confirmada diretamente com o restaurante.
-              </p>
-              <div className="reservation-note">
-                <span className="note-icon"><MapPin size={19} aria-hidden="true" /></span>
-                <div>
-                  <strong>Visite-nos no Cuito</strong>
-                  <span>{RESTAURANT.address}</span>
-                </div>
-              </div>
-            </div>
-
-            <form className="reservation-form" onSubmit={handleReservation}>
-              <div className="form-heading">
-                <span>RESERVAS</span>
-                <h3>Solicitar uma mesa</h3>
-                <p>Preencha os campos abaixo. A reserva não fica confirmada automaticamente.</p>
-              </div>
-              <div className="form-grid">
-                <label className="form-field form-field--full">
-                  <span>Nome completo</span>
-                  <input name="name" type="text" placeholder="Como se chama?" autoComplete="name" required />
-                </label>
-                <label className="form-field">
-                  <span>Telefone</span>
-                  <input name="phone" type="tel" placeholder="O seu contacto" autoComplete="tel" required />
-                </label>
-                <label className="form-field">
-                  <span>Número de pessoas</span>
-                  <select name="people" defaultValue="2" required>
-                    <option value="1">1 pessoa</option>
-                    <option value="2">2 pessoas</option>
-                    <option value="3">3 pessoas</option>
-                    <option value="4">4 pessoas</option>
-                    <option value="5">5 pessoas</option>
-                    <option value="6">6 pessoas</option>
-                    <option value="7">7 pessoas</option>
-                    <option value="8">8 pessoas</option>
-                    <option value="9 ou mais">9 ou mais pessoas</option>
-                  </select>
-                </label>
-                <label className="form-field">
-                  <span>Data pretendida</span>
-                  <input name="date" type="date" min={minDate} required />
-                </label>
-                <label className="form-field">
-                  <span>Hora pretendida</span>
-                  <input name="time" type="time" required />
-                </label>
-                <label className="form-field form-field--full">
-                  <span>Observações <small>(opcional)</small></span>
-                  <textarea name="note" rows={3} placeholder="Algum pedido especial?"></textarea>
-                </label>
-              </div>
-              <button className="button button--dark form-submit" type="submit">
-                Preparar pedido <ArrowRight size={17} aria-hidden="true" />
-              </button>
-              {reservationStatus && (
-                <p className="reservation-status" role="status" aria-live="polite">
-                  {reservationStatus}
-                </p>
-              )}
-              <p className="form-privacy">
-                Os dados deste formulário não são guardados neste site.
-              </p>
-            </form>
           </div>
         </section>
 
