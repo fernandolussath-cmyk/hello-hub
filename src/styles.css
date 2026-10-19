@@ -1851,3 +1851,390 @@ img {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* SULEIMAN full menu page */
+.home-menu-teaser {
+  background: var(--cream-deep);
+}
+.home-menu-teaser-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: clamp(35px, 7vw, 90px);
+}
+.home-menu-teaser h2 {
+  margin: 0;
+  color: var(--pine);
+  font: 400 clamp(3.5rem, 6vw, 5.4rem)/0.93 var(--serif);
+  letter-spacing: -0.045em;
+}
+.home-menu-teaser h2 em { color: #a98242; font-weight: 400; }
+.home-menu-teaser-grid > div:first-child > p:not(.eyebrow) {
+  max-width: 410px;
+  margin: 24px 0 28px;
+  color: #666b61;
+  font-size: 12px;
+  line-height: 2;
+}
+.home-menu-teaser-art {
+  position: relative;
+  min-width: 0;
+}
+.home-menu-teaser-art img {
+  width: 100%;
+  height: clamp(300px, 38vw, 460px);
+  object-fit: cover;
+}
+.home-menu-teaser-art span {
+  position: absolute;
+  left: -18px;
+  bottom: 24px;
+  padding: 15px 20px;
+  background: var(--paper);
+  color: var(--pine);
+  font: italic 22px var(--serif);
+  box-shadow: 0 8px 28px #00000012;
+}
+.whatsapp-float {
+  position: fixed;
+  z-index: 80;
+  right: 25px;
+  bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border: 1px solid rgba(255,255,255,.62);
+  border-radius: 50%;
+  background: #20bd5a;
+  color: white;
+  box-shadow: 0 8px 25px rgba(18, 110, 56, .28);
+  animation: whatsapp-breathe 2.6s ease-in-out infinite;
+  transition: transform 180ms ease, background 180ms ease;
+}
+.whatsapp-float:hover {
+  transform: translateY(-3px) scale(1.04);
+  background: #159e49;
+  animation-play-state: paused;
+}
+.whatsapp-float-label {
+  position: absolute;
+  right: 71px;
+  padding: 10px 13px;
+  background: var(--pine-deep);
+  color: #fffdf7;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(5px);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+.whatsapp-float:hover .whatsapp-float-label,
+.whatsapp-float:focus-visible .whatsapp-float-label {
+  opacity: 1;
+  transform: translateX(0);
+}
+@keyframes whatsapp-breathe {
+  0%, 100% { box-shadow: 0 8px 25px rgba(18,110,56,.25), 0 0 0 0 rgba(32,189,90,.32); }
+  50% { box-shadow: 0 8px 25px rgba(18,110,56,.28), 0 0 0 10px rgba(32,189,90,0); }
+}
+.menu-page-header { gap: 20px; }
+.menu-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  color: #53594f;
+  font-size: 11px;
+  font-weight: 600;
+}
+.menu-back-link:hover { color: #a27f3f; }
+.menu-page-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(13,29,21,.94), rgba(13,29,21,.72)),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=85") center 54%/cover;
+  color: var(--paper);
+}
+.menu-page-hero::after {
+  position: absolute;
+  z-index: -1;
+  right: 8%;
+  bottom: -95px;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgba(225,204,153,.22);
+  border-radius: 50%;
+  content: "";
+}
+.menu-page-hero-inner { padding-block: clamp(75px, 10vw, 130px); }
+.menu-page-hero h1 {
+  margin: 0;
+  color: #fffdf7;
+  font: 400 clamp(4.2rem, 8vw, 7.2rem)/.87 var(--serif);
+  letter-spacing: -.045em;
+}
+.menu-page-hero h1 em { color: var(--gold-light); font-weight: 400; }
+.menu-page-hero-inner > p:not(.eyebrow) {
+  max-width: 510px;
+  margin: 27px 0 0;
+  color: rgba(255,253,247,.73);
+  font-size: 13px;
+  line-height: 1.9;
+}
+.menu-page-location {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 30px;
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: .07em;
+}
+.menu-catalog-section { padding-block: 76px 105px; background: var(--cream); }
+.menu-catalog-intro {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 35px;
+  margin-bottom: 30px;
+}
+.menu-catalog-intro h2 {
+  margin: 0;
+  color: var(--pine);
+  font: 400 clamp(3.2rem, 5.4vw, 4.8rem)/.95 var(--serif);
+  letter-spacing: -.04em;
+}
+.menu-catalog-intro h2 em { color: #a98242; }
+.menu-catalog-intro > p {
+  max-width: 360px;
+  margin: 0 0 5px;
+  color: #73766d;
+  font-size: 11px;
+  line-height: 1.9;
+}
+.menu-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 470px;
+  min-height: 49px;
+  padding: 0 15px;
+  border: 1px solid #dedbce;
+  background: var(--paper);
+  color: #9b804f;
+}
+.menu-search:focus-within { border-color: #a68a54; box-shadow: 0 0 0 3px rgba(200,169,107,.12); }
+.menu-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--pine);
+  font-size: 11px;
+}
+.menu-category-nav {
+  display: flex;
+  gap: 8px;
+  padding: 22px 0 27px;
+  margin-bottom: 39px;
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.menu-category-nav button {
+  min-height: 38px;
+  padding: 0 14px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(23,43,34,.18);
+  background: transparent;
+  color: #64695f;
+  font-size: 10px;
+  transition: all 160ms ease;
+}
+.menu-category-nav button:hover,
+.menu-category-nav button.active {
+  border-color: var(--pine);
+  background: var(--pine);
+  color: var(--paper);
+}
+.menu-catalog { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 55px; align-items: start; }
+.menu-category-block { min-width: 0; scroll-margin-top: 110px; }
+.menu-category-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding-bottom: 19px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid rgba(23,43,34,.19);
+}
+.menu-category-heading > span {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(200,169,107,.75);
+  color: #a27f3f;
+  font: 500 19px var(--serif);
+}
+.menu-category-heading h3 {
+  margin: 0;
+  color: var(--pine);
+  font: 600 31px/1 var(--serif);
+  letter-spacing: -.02em;
+}
+.menu-category-heading p {
+  margin: 7px 0 0;
+  color: #77796f;
+  font-size: 10px;
+  line-height: 1.7;
+}
+.menu-item-list { display: flex; flex-direction: column; }
+.menu-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 0 13px;
+  border-bottom: 1px dotted rgba(23,43,34,.19);
+}
+.menu-item-main { min-width: 0; }
+.menu-item h4 {
+  margin: 0;
+  color: #2c382e;
+  font: 600 20px/1.12 var(--serif);
+}
+.menu-item p {
+  margin: 6px 0 0;
+  color: #77796f;
+  font-size: 10px;
+  line-height: 1.7;
+}
+.menu-item-price {
+  flex: 0 0 auto;
+  padding-top: 2px;
+  color: #9b793c;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.menu-category-block:has(.pizza-price-head) { grid-column: 1 / -1; }
+.pizza-price-head,
+.pizza-prices {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) repeat(3, minmax(75px, .7fr));
+  gap: 12px;
+  align-items: center;
+}
+.pizza-price-head {
+  padding: 12px 0;
+  color: #a27f3f;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.pizza-price-head span:not(:first-child) { text-align: right; }
+.menu-item--pizza { align-items: center; }
+.pizza-prices { flex: 0 0 53%; }
+.pizza-prices span {
+  color: #9b793c;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+}
+.menu-final-note {
+  margin: 40px 0 0;
+  color: #7c7d72;
+  font-size: 10px;
+  line-height: 1.8;
+  text-align: center;
+}
+.menu-order-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 38px;
+  padding: 28px 30px;
+  background: var(--pine);
+  color: var(--paper);
+}
+.menu-order-cta > div > span {
+  color: var(--gold-light);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .18em;
+}
+.menu-order-cta h3 {
+  margin: 8px 0 6px;
+  font: 500 28px/1.1 var(--serif);
+}
+.menu-order-cta p {
+  margin: 0;
+  color: rgba(255,253,247,.65);
+  font-size: 10px;
+  line-height: 1.8;
+}
+.menu-order-cta .button { flex: 0 0 auto; }
+.menu-empty {
+  grid-column: 1/-1;
+  padding: 55px 20px;
+  color: #73766d;
+  text-align: center;
+}
+.menu-empty > svg { margin: 0 auto; color: #a27f3f; }
+.menu-empty h3 { margin: 15px 0 8px; color: var(--pine); font: 600 30px var(--serif); }
+.menu-empty p { margin: 0 0 20px; font-size: 11px; }
+@media (max-width: 850px) {
+  .home-menu-teaser-grid { gap: 35px; }
+  .menu-catalog { gap: 39px 30px; }
+  .menu-catalog-intro { align-items: flex-start; flex-direction: column; gap: 15px; }
+  .menu-order-cta { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 640px) {
+  .home-menu-teaser-grid { grid-template-columns: 1fr; gap: 29px; }
+  .home-menu-teaser h2 { font-size: clamp(3.2rem, 13vw, 4.2rem); }
+  .home-menu-teaser-art img { height: 285px; }
+  .home-menu-teaser-art span { left: -5px; bottom: 15px; padding: 12px 15px; font-size: 19px; }
+  .whatsapp-float { right: 16px; bottom: 17px; width: 56px; height: 56px; }
+  .whatsapp-float-label { display: none; }
+  .menu-page-header { gap: 10px; padding-inline: 16px; }
+  .menu-page-header .brand { gap: 7px; }
+  .menu-page-header .brand-mark { width: 34px; height: 34px; font-size: 25px; }
+  .menu-page-header .brand-copy strong { font-size: 11px; letter-spacing: .13em; }
+  .menu-page-header .brand-copy small { font-size: 7px; }
+  .menu-back-link { font-size: 0; gap: 0; }
+  .menu-back-link svg { width: 20px; height: 20px; }
+  .menu-page-header .nav-reservation { min-height: 38px; gap: 6px; padding-inline: 10px; font-size: 9px; }
+  .menu-page-hero-inner { padding-block: 70px 76px; }
+  .menu-page-hero h1 { font-size: clamp(3.65rem, 14vw, 5rem); }
+  .menu-page-hero-inner > p:not(.eyebrow) { font-size: 11px; }
+  .menu-catalog-section { padding-block: 58px 75px; }
+  .menu-catalog-intro h2 { font-size: 3.3rem; }
+  .menu-category-nav { margin-inline: -20px; padding-inline: 20px; }
+  .menu-catalog { grid-template-columns: 1fr; gap: 36px; }
+  .menu-category-block:has(.pizza-price-head) { grid-column: auto; }
+  .menu-category-heading h3 { font-size: 29px; }
+  .menu-item h4 { font-size: 19px; }
+  .menu-item p { font-size: 10px; }
+  .menu-item-price { font-size: 10px; }
+  .pizza-price-head, .pizza-prices { grid-template-columns: minmax(0, 1.15fr) repeat(3, minmax(53px, .7fr)); gap: 7px; }
+  .pizza-price-head { font-size: 7px; letter-spacing: .03em; }
+  .pizza-prices { flex-basis: 61%; }
+  .pizza-prices span { font-size: 9px; }
+  .menu-item--pizza { gap: 8px; }
+  .menu-order-cta { padding: 24px 20px; }
+  .menu-order-cta h3 { font-size: 25px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float { animation: none; }
+}
