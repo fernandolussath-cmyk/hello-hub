@@ -2305,3 +2305,6 @@ img {
 .checkout-total small { flex-basis:100%; color:#77796f; font-size:9px; }
 @media(max-width:900px) { .order-layout { grid-template-columns:1fr; } .order-cart { position:static; } .workflow-grid,.checkout-layout { grid-template-columns:1fr; } .workflow-intro > p:not(.eyebrow) { max-width:620px; } }
 @media(max-width:640px) { .workflow-section,.order-section,.checkout-section { padding:55px 0 70px; } .workflow-grid,.checkout-layout { gap:30px; } .workflow-intro h2 { font-size:clamp(3.2rem,13vw,4.4rem); } .order-product { align-items:flex-start; gap:8px; } .order-product-info h4 { font-size:19px; } .order-add-button { padding-inline:8px; font-size:9px; } .order-cart { padding:17px; } .cart-line { flex-direction:column; } .cart-qty { align-self:flex-start; } .home-cta-row { align-items:stretch; flex-direction:column; } .home-cta-row .button { justify-content:center; } }
+
+/* Ocultar o badge do Lovable */
+#lovable-badge { display: none !important; }
