@@ -136,7 +136,7 @@ function Index() {
           <a href="/menu" onClick={closeMobileMenu}>Menu</a>
           <a href="#experiencia" onClick={closeMobileMenu}>Experiência</a>
           <a href="#contactos" onClick={closeMobileMenu}>Contactos</a>
-          <a className="nav-reservation" href="#reservas" onClick={closeMobileMenu}>
+          <a className="nav-reservation" href="/reservas" onClick={closeMobileMenu}>
             Reservar mesa <ArrowUpRight size={15} aria-hidden="true" />
           </a>
         </nav>
@@ -161,7 +161,7 @@ function Index() {
               <a className="button button--gold" href="/menu">
                 Explorar o menu <ArrowRight size={17} aria-hidden="true" />
               </a>
-              <a className="button button--outline-light" href="#reservas">
+              <a className="button button--outline-light" href="/reservas">
                 Reservar mesa
               </a>
             </div>
@@ -212,7 +212,7 @@ function Index() {
               <p className="eyebrow"><span /> O NOSSO CARDÁPIO</p>
               <h2 id="menu-teaser-title">Sabores para<br /><em>todos os apetites.</em></h2>
               <p>Dos hambúrgueres e grelhados às pizzas, pratos tradicionais, sandes e sobremesas: descubra o menu SULEIMAN e consulte os preços.</p>
-              <a className="button button--dark" href="/menu">Ver menu completo <ArrowRight size={17} aria-hidden="true" /></a>
+              <div className="home-cta-row"><a className="button button--dark" href="/menu">Ver menu completo <ArrowRight size={17} aria-hidden="true" /></a><a className="button button--gold" href="/pedidos">Pedir comida <ArrowRight size={17} aria-hidden="true" /></a></div>
             </div>
             <div className="home-menu-teaser-art">
               <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Seleção de pratos preparados para partilhar" loading="lazy" />
@@ -256,7 +256,7 @@ function Index() {
                   <div><h3>Momentos para partilhar</h3><p>Uma boa mesa é sempre melhor quando estamos juntos.</p></div>
                 </div>
               </div>
-              <a className="button button--gold" href="#reservas">
+              <a className="button button--gold" href="/reservas">
                 Planeie a sua visita <ArrowRight size={17} aria-hidden="true" />
               </a>
             </div>
