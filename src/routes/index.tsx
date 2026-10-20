@@ -21,14 +21,9 @@ export const Route = createFileRoute("/")({
 
 const galleryImages = [
   {
-    src: "/images/suleiman-mural.avif",
-    alt: "Interior do restaurante SULEIMAN com mural decorativo",
-    className: "gallery-image gallery-image--large",
-  },
-  {
     src: "/images/suleiman-interior.avif",
     alt: "Mesas preparadas no interior do restaurante SULEIMAN",
-    className: "gallery-image",
+    className: "gallery-image gallery-image--large",
   },
   {
     src: "/images/suleiman-exterior.avif",
@@ -93,7 +88,7 @@ function Index() {
           <img
             className="hero-image"
             src="/images/suleiman-exterior.avif"
-            alt="Ambiente de restaurante acolhedor, com mesas preparadas para receber"
+            alt="Área exterior do SULEIMAN com jardim e iluminação acolhedora"
             fetchPriority="high"
           />
           <div className="hero-overlay" />
@@ -161,7 +156,7 @@ function Index() {
               <div className="home-cta-row"><Link className="button button--dark" to="/menu">Ver menu completo <ArrowRight size={17} aria-hidden="true" /></Link><Link className="button button--gold" to="/pedidos">Pedir comida <ArrowRight size={17} aria-hidden="true" /></Link></div>
             </div>
             <div className="home-menu-teaser-art">
-              <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Imagem ilustrativa de uma seleção de pratos" loading="lazy" />
+              <img src="/images/suleiman-interior.avif" alt="Interior do restaurante SULEIMAN" loading="lazy" />
               <span>Feito para partilhar</span>
             </div>
           </div>
@@ -171,8 +166,8 @@ function Index() {
           <div className="page-container experience-layout">
             <div className="experience-visual">
               <img
-                src="/images/suleiman-mural.avif"
-                alt="Mesa com uma seleção de pratos preparados para partilhar"
+                src="/images/suleiman-exterior.avif"
+                alt="Área exterior do SULEIMAN com jardim e iluminação acolhedora"
                 loading="lazy"
               />
               <div className="experience-stamp">
