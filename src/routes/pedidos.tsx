@@ -40,7 +40,7 @@ function OrdersPage() {
   function add(item: (typeof categories)[number]["items"][number], catId: string) {
     const index = sizeByItem[catId+":"+item.name] ?? 0;
     const size = item.prices ? ["Média","Grande","Familiar"][index] : undefined;
-    const unitPrice = item.prices ? parsePrice(item.prices[index]) : parsePrice(item.price || "0");
+    const unitPrice = item.prices ? parsePrice(item.prices[index] ?? "0") : parsePrice(item.price || "0");
     const id = catId+":"+item.name+(size ? ":"+size : "");
     setCart(old => { const existing=old.find(line=>line.id===id); return existing ? old.map(line=>line.id===id?{...line,quantity:line.quantity+1}:line) : [...old,{id,name:item.name+(size?" ("+size+")":""),unitPrice,quantity:1,size}]; });
     setStatus("");
