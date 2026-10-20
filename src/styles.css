@@ -2262,7 +2262,7 @@ img {
 .order-add-button:hover { background:var(--pine); color:var(--paper); }
 .pizza-size-select { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:12px; color:#72766c; font-size:10px; }
 .pizza-size-select select { max-width:100%; min-height:34px; padding:5px 8px; border:1px solid #dedbce; background:var(--paper); color:var(--pine); font-size:10px; }
-.order-cart { position:sticky; top:20px; padding:22px; border:1px solid #e0ddcf; background:var(--paper); box-shadow:0 12px 36px #172b220b; }
+.order-cart { position:sticky; top:20px; scroll-margin-top:70px; padding:22px; border:1px solid #e0ddcf; background:var(--paper); box-shadow:0 12px 36px #172b220b; }
 .order-cart-heading { display:flex; align-items:center; gap:10px; padding-bottom:17px; border-bottom:1px solid var(--line); color:var(--pine); }
 .order-cart-heading h3 { margin:0; flex:1; font:600 27px var(--serif); }
 .order-cart-heading > span { display:grid; place-items:center; width:26px; height:26px; border-radius:50%; background:var(--pine); color:white; font-size:11px; }
