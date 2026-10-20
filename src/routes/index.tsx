@@ -9,7 +9,6 @@ import {
   Heart,
   MapPin,
   Menu as MenuIcon,
-  Sparkles,
   Users,
   X,
 } from "lucide-react";
