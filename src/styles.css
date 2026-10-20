@@ -1959,7 +1959,7 @@ img {
   overflow: hidden;
   background:
     linear-gradient(90deg, rgba(13,29,21,.94), rgba(13,29,21,.72)),
-    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=85") center 54%/cover;
+    url("/images/suleiman-exterior.avif") center 54%/cover;
   color: var(--paper);
 }
 .menu-page-hero::after {

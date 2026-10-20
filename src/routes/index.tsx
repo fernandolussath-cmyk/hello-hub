@@ -21,18 +21,18 @@ export const Route = createFileRoute("/")({
 
 const galleryImages = [
   {
-    src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85",
-    alt: "Mesa preparada num ambiente de restaurante acolhedor",
+    src: "/images/suleiman-mural.avif",
+    alt: "Interior do restaurante SULEIMAN com mural decorativo",
     className: "gallery-image gallery-image--large",
   },
   {
-    src: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85",
-    alt: "Interior de restaurante com mesas prontas para receber clientes",
+    src: "/images/suleiman-interior.avif",
+    alt: "Mesas preparadas no interior do restaurante SULEIMAN",
     className: "gallery-image",
   },
   {
-    src: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85",
-    alt: "Mesa com pratos preparados para partilhar",
+    src: "/images/suleiman-exterior.avif",
+    alt: "Área exterior do SULEIMAN com jardim e iluminação acolhedora",
     className: "gallery-image",
   },
 ];
@@ -92,7 +92,7 @@ function Index() {
         <section className="hero" id="inicio" aria-labelledby="hero-title">
           <img
             className="hero-image"
-            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2200&q=90"
+            src="/images/suleiman-exterior.avif"
             alt="Ambiente de restaurante acolhedor, com mesas preparadas para receber"
             fetchPriority="high"
           />
@@ -141,7 +141,7 @@ function Index() {
           <div className="page-container intro-image-wrap">
             <img
               className="intro-image"
-              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85"
+              src="/images/suleiman-interior.avif"
               alt="Mesa cuidadosamente posta num espaço de restauração"
               loading="lazy"
             />
@@ -161,7 +161,7 @@ function Index() {
               <div className="home-cta-row"><Link className="button button--dark" to="/menu">Ver menu completo <ArrowRight size={17} aria-hidden="true" /></Link><Link className="button button--gold" to="/pedidos">Pedir comida <ArrowRight size={17} aria-hidden="true" /></Link></div>
             </div>
             <div className="home-menu-teaser-art">
-              <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Seleção de pratos preparados para partilhar" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Imagem ilustrativa de uma seleção de pratos" loading="lazy" />
               <span>Feito para partilhar</span>
             </div>
           </div>
@@ -171,7 +171,7 @@ function Index() {
           <div className="page-container experience-layout">
             <div className="experience-visual">
               <img
-                src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=85"
+                src="/images/suleiman-mural.avif"
                 alt="Mesa com uma seleção de pratos preparados para partilhar"
                 loading="lazy"
               />
@@ -227,7 +227,7 @@ function Index() {
                 </figure>
               ))}
             </div>
-            <p className="gallery-disclaimer">Imagens ilustrativas de gastronomia e ambientes de restauração.</p>
+            <p className="gallery-disclaimer">Fotografias reais do ambiente do SULEIMAN.</p>
           </div>
         </section>
 
