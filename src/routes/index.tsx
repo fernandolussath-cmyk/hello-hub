@@ -16,6 +16,14 @@ import {
 import { RESTAURANT } from "../config/restaurant";
 
 export const Route = createFileRoute("/")({
+  head: () => ({ meta: [
+    { title: "SULEIMAN Restaurante — Cuito, Bié" },
+    { name: "description", content: "Restaurante SULEIMAN no Cuito: menu variado, pedidos pelo WhatsApp e reservas de mesa." },
+    { property: "og:title", content: "SULEIMAN Restaurante — Cuito, Bié" },
+    { property: "og:description", content: "Menu variado, pedidos pelo WhatsApp e reservas de mesa." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary_large_image" },
+  ]}),
   component: Index,
 });
 
@@ -26,8 +34,8 @@ const galleryImages = [
     className: "gallery-image gallery-image--large",
   },
   {
-    src: "/images/suleiman-exterior.avif",
-    alt: "Área exterior do SULEIMAN com jardim e iluminação acolhedora",
+    src: "/images/suleiman-mural.avif",
+    alt: "Mural decorativo no interior do SULEIMAN",
     className: "gallery-image",
   },
 ];
@@ -85,14 +93,7 @@ function Index() {
 
       <main>
         <section className="hero" id="inicio" aria-labelledby="hero-title">
-          <img
-            className="hero-image"
-            src="/images/suleiman-exterior.avif"
-            alt="Área exterior do SULEIMAN com jardim e iluminação acolhedora"
-            fetchPriority="high"
-          />
-          <div className="hero-overlay" />
-          <div className="hero-content page-container">
+          <div className="hero-layout page-container"><div className="hero-content">
             <p className="eyebrow eyebrow--light"><span /> GASTRONOMIA · HOSPITALIDADE · MOMENTOS</p>
             <h1 id="hero-title">O prazer de<br /><em>estar à mesa.</em></h1>
             <p className="hero-description">
@@ -110,6 +111,10 @@ function Index() {
               <span className="hero-location-line" />
               <span>{RESTAURANT.locationLabel}</span>
             </div>
+          </div>
+          <figure className="hero-photo">
+            <img src="/images/suleiman-interior.avif" alt="Sala do restaurante SULEIMAN com mesas preparadas" width={480} height={270} fetchPriority="high" />
+          </figure>
           </div>
           <a className="hero-scroll" href="#historia" aria-label="Descer para conhecer o restaurante">
             <span>DESCOBRIR</span><ArrowDownRight size={18} aria-hidden="true" />
@@ -136,8 +141,9 @@ function Index() {
           <div className="page-container intro-image-wrap">
             <img
               className="intro-image"
-              src="/images/suleiman-interior.avif"
-              alt="Mesa cuidadosamente posta num espaço de restauração"
+              src="/images/suleiman-mural.avif"
+              alt="Mural decorativo no interior do SULEIMAN"
+              width={480} height={270}
               loading="lazy"
             />
             <div className="image-caption">
@@ -166,8 +172,9 @@ function Index() {
           <div className="page-container experience-layout">
             <div className="experience-visual">
               <img
-                src="/images/suleiman-exterior.avif"
-                alt="Área exterior do SULEIMAN com jardim e iluminação acolhedora"
+                src="/images/suleiman-mural.avif"
+                alt="Mural decorativo no interior do SULEIMAN"
+                width={480} height={270}
                 loading="lazy"
               />
               <div className="experience-stamp">
