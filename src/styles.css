@@ -2342,3 +2342,9 @@ img {
 @keyframes cart-pulse { 0%{transform:scale(1)} 40%{transform:scale(1.06)} 100%{transform:scale(1)} }
 .order-cart-bar.pulse strong, .order-add-button.pulse { animation:cart-pulse .35s ease; }
 @media (max-width:640px) { .order-cart-bar { margin-inline:-4px; padding:9px 12px; } .order-cart-bar span { display:none; } }
+.home-menu-teaser-art { max-width:none; }
+.teaser-card { padding:clamp(28px,4vw,46px); background:var(--pine-deep); color:var(--paper); border:1px solid rgba(200,169,107,.45); }
+.teaser-card small { display:block; margin-bottom:16px; color:var(--gold-light); font-size:10px; font-weight:700; letter-spacing:.16em; }
+.teaser-card p { margin:0 0 24px; font:400 clamp(1.5rem,2.4vw,2rem)/1.35 var(--serif); }
+.teaser-card a { display:inline-flex; align-items:center; gap:8px; color:var(--gold-light); font-size:11px; font-weight:700; }
+.gallery-grid { grid-template-columns:minmax(0,480px); }
