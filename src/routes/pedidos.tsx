@@ -16,7 +16,7 @@ export const Route = createFileRoute("/pedidos")({
   component: OrdersPage,
 });
 
-type CartLine = { id: string; name: string; unitPrice: number; quantity: number; size?: string };
+type CartLine = { id: string; name: string; unitPrice: number; quantity: number; size?: string | undefined };
 const parsePrice = (price: string) => Number(price.replace(/[^0-9]/g, ""));
 const money = (value: number) => new Intl.NumberFormat("pt-AO").format(value) + " Kz";
 
