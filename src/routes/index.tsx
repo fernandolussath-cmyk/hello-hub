@@ -9,7 +9,6 @@ import {
   Heart,
   MapPin,
   Menu as MenuIcon,
-  Sparkles,
   Users,
   X,
 } from "lucide-react";
@@ -29,13 +28,8 @@ export const Route = createFileRoute("/")({
 
 const galleryImages = [
   {
-    src: "/images/suleiman-interior.avif",
-    alt: "Mesas preparadas no interior do restaurante SULEIMAN",
-    className: "gallery-image gallery-image--large",
-  },
-  {
-    src: "/images/suleiman-mural.avif",
-    alt: "Mural decorativo no interior do SULEIMAN",
+    src: "/images/suleiman-exterior.avif",
+    alt: "Área exterior do SULEIMAN com jardim e iluminação acolhedora",
     className: "gallery-image",
   },
 ];
@@ -138,19 +132,6 @@ function Index() {
               </a>
             </div>
           </div>
-          <div className="page-container intro-image-wrap">
-            <img
-              className="intro-image"
-              src="/images/suleiman-mural.avif"
-              alt="Mural decorativo no interior do SULEIMAN"
-              width={480} height={270}
-              loading="lazy"
-            />
-            <div className="image-caption">
-              <span className="caption-sparkle"><Sparkles size={19} strokeWidth={1.6} aria-hidden="true" /></span>
-              <span>Um lugar para chegar, sentar e desfrutar.</span>
-            </div>
-          </div>
         </section>
 
         <section className="home-menu-teaser section-pad" aria-labelledby="menu-teaser-title">
@@ -162,8 +143,7 @@ function Index() {
               <div className="home-cta-row"><Link className="button button--dark" to="/menu">Ver menu completo <ArrowRight size={17} aria-hidden="true" /></Link><Link className="button button--gold" to="/pedidos">Pedir comida <ArrowRight size={17} aria-hidden="true" /></Link></div>
             </div>
             <div className="home-menu-teaser-art">
-              <img src="/images/suleiman-interior.avif" alt="Interior do restaurante SULEIMAN" loading="lazy" />
-              <span>Feito para partilhar</span>
+              <div className="teaser-card"><small>DO PEQUENO-ALMOÇO AO JANTAR</small><p>Hambúrgueres · Grelhados · Pizzas · Pratos tradicionais · Sandes · Sobremesas</p><Link to="/menu">Ver o menu <ArrowRight size={15} aria-hidden="true" /></Link></div>
             </div>
           </div>
         </section>
@@ -225,7 +205,7 @@ function Index() {
             <div className="gallery-grid">
               {galleryImages.map((image) => (
                 <figure className={image.className} key={image.src}>
-                  <img src={image.src} alt={image.alt} loading="lazy" />
+                  <img src={image.src} alt={image.alt} width={480} height={270} loading="lazy" />
                 </figure>
               ))}
             </div>
