@@ -79,12 +79,11 @@ function OrdersPage() {
     </header>
     <main>
       <section className="menu-page-hero"><div className="page-container menu-page-hero-inner">
-        <p className="eyebrow eyebrow--light"><span/> CARDÁPIO SULEIMAN</p><h1>Cardápio SULEIMAN</h1>
+        <h1>Cardápio SULEIMAN</h1>
         <p>Escolha os pratos, ajuste as quantidades e envie o pedido pelo WhatsApp. Pode pedir entrega ao domicílio ou escolher consumir no restaurante.</p>
-        <div className="menu-page-location"><ShoppingBag size={17}/> Pagamento por referência · Entidade 10116</div>
       </div></section>
       <section className="order-section"><div className="page-container">
-        <div className="menu-catalog-intro"><div><p className="eyebrow"><span/> ESCOLHA OS SEUS FAVORITOS</p><h2>Monte o seu <em>pedido</em></h2></div><p>Preços em kwanzas (Kz). O subtotal não inclui eventual taxa de entrega, que será confirmada pela equipa.</p></div>
+        <div className="menu-catalog-intro"><div><p className="eyebrow"><span/> ESCOLHA OS SEUS FAVORITOS</p><h2>Faça o seu <em>pedido</em></h2></div><p>Preços em kwanzas (Kz). O subtotal não inclui eventual taxa de entrega, que será confirmada pela equipa.</p></div>
         <div className="order-layout">
           <div className="order-catalog">
             <div className="order-cart-bar" role="status" aria-live="polite"><strong><ShoppingBag size={17}/> Carrinho · {itemCount} {itemCount===1?"item":"itens"}</strong><span>{money(total)}</span><button type="button" onClick={()=>document.getElementById("carrinho")?.scrollIntoView({behavior:"smooth",block:"start"})}>Ver carrinho</button></div>
