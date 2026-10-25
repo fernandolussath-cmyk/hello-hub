@@ -16,7 +16,7 @@ function CheckoutPage() {
   const [cart, setCart] = useState<CartLine[]>([]);
   const [hydrated, setHydrated] = useState(false);
   const [fulfilment, setFulfilment] = useState("entrega");
-  const [customer, setCustomer] = useState({ name: "", phone: "", address: "", time: "", notes: "", payer: "", paymentNote: "" });
+  const [customer, setCustomer] = useState({ name: "", phone: "", address: "", time: "", notes: "" });
   const [status, setStatus] = useState("");
 
   useEffect(() => {
@@ -55,8 +55,6 @@ function CheckoutPage() {
       "", "PEDIDOS", ...lines, "", "Subtotal dos produtos: " + money(total),
       "TAXA DE ENTREGA: a confirmar pela equipa, não incluída no subtotal.",
       "", "PAGAMENTO POR REFERÊNCIA", "Entidade: 10116", "Referência: 926892288",
-      "Titular do pagamento: " + customer.payer,
-      customer.paymentNote ? "Observação/código do pagamento: " + customer.paymentNote : "",
       "Valor a pagar pelos produtos: " + money(total),
       "", "Vou efetuar o pagamento e anexar o comprovativo nesta conversa do WhatsApp. Por favor, confirmem o pedido e eventual taxa de entrega."
     ].filter(Boolean).join("\n");
@@ -109,8 +107,6 @@ function CheckoutPage() {
                 <p>Depois de preencher os seus dados, utilize os dados abaixo para efetuar o pagamento.</p>
                 <div><small>Entidade</small><strong>10116</strong></div>
                 <div><small>Referência</small><strong>926892288</strong></div>
-                <label className="form-field form-field--full"><span>Nome do titular do pagamento</span><input value={customer.payer} onChange={e => setCustomer({ ...customer, payer: e.target.value })} required placeholder="Nome que constará no pagamento"/></label>
-                <label className="form-field form-field--full"><span>Código ou observação do pagamento <small>(opcional)</small></span><input value={customer.paymentNote} onChange={e => setCustomer({ ...customer, paymentNote: e.target.value })} placeholder="Se tiver, indique aqui"/></label>
                 <p>O pagamento é confirmado manualmente pela equipa. Depois de pagar, anexe o comprovativo na conversa do WhatsApp.</p>
               </section>
 
