@@ -79,7 +79,7 @@ function OrdersPage() {
     </header>
     <main>
       <section className="menu-page-hero"><div className="page-container menu-page-hero-inner">
-        <p className="eyebrow eyebrow--light"><span/> ENCOMENDAS SULEIMAN</p><h1>O seu prato,<br/><em>à sua maneira.</em></h1>
+        <p className="eyebrow eyebrow--light"><span/> CARDÁPIO SULEIMAN</p><h1>Cardápio SULEIMAN</h1>
         <p>Escolha os pratos, ajuste as quantidades e envie o pedido pelo WhatsApp. Pode pedir entrega ao domicílio ou escolher consumir no restaurante.</p>
         <div className="menu-page-location"><ShoppingBag size={17}/> Pagamento por referência · Entidade 10116</div>
       </div></section>
