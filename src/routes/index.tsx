@@ -30,9 +30,8 @@ function Home() {
           <nav className="hidden items-center gap-7 text-sm md:flex">
             <a href="#inicio" className="text-[#e5bd62]">Início</a>
             <a href="#experiencia" className="hover:text-[#e5bd62]">Experiência</a>
-            <Link to="/pedidos" className="hover:text-[#e5bd62]">Menu / Pedir comida</Link>
+            <Link to="/pedidos" className="hover:text-[#e5bd62]">Menu</Link>
             <Link to="/reservas" className="hover:text-[#e5bd62]">Reservas</Link>
-            <Link to="/pedidos" className="hover:text-[#e5bd62]">Pedidos</Link>
           </nav>
           <a href="https://wa.me/244931243054" target="_blank" rel="noreferrer" className="hidden items-center gap-2 rounded-full border border-[#e5bd62] px-4 py-2 text-sm text-[#e5bd62] sm:flex"><MessageCircle size={17}/> WhatsApp</a>
         </div>
@@ -49,7 +48,7 @@ function Home() {
               <h1 className="font-serif text-6xl leading-[0.95] sm:text-7xl lg:text-8xl">Sabores que<br/><em className="text-[#e5bd62]">reúnem.</em></h1>
               <p className="mt-6 max-w-xl text-base leading-7 text-white/85 sm:text-lg">Um espaço pensado para boa comida, boa companhia e momentos que merecem ser lembrados.</p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Link to="/pedidos" className="inline-flex items-center gap-3 rounded-full bg-[#e5bd62] px-6 py-3.5 font-semibold text-[#03241c]">Pedir comida <ArrowRight size={18}/></Link>
+                <Link to="/pedidos" className="inline-flex items-center gap-3 rounded-full bg-[#e5bd62] px-6 py-3.5 font-semibold text-[#03241c]">Menu <ArrowRight size={18}/></Link>
                 <Link to="/reservas" className="inline-flex items-center gap-3 rounded-full border border-white/70 bg-black/20 px-6 py-3.5 font-semibold backdrop-blur-sm">Reservar mesa <CalendarDays size={18}/></Link>
               </div>
               <p className="mt-8 flex items-center gap-2 text-sm text-white/75"><MapPin size={17} className="text-[#e5bd62]"/> {RESTAURANT.locationLabel}</p>
@@ -71,7 +70,7 @@ function Home() {
             <p className="mb-4 flex items-center gap-3 text-xs tracking-[0.35em] text-[#e5bd62]"><span className="h-px w-10 bg-[#e5bd62]"/> A EXPERIÊNCIA SULEIMAN</p>
             <h2 className="font-serif text-5xl leading-tight sm:text-6xl">Mais do que uma refeição.<br/><em className="text-[#e5bd62]">Um momento.</em></h2>
             <p className="mt-6 max-w-xl leading-7 text-white/65">Cada prato, cada mesa e cada detalhe são parte de uma experiência feita para receber bem. Venha descobrir um restaurante onde a comida aproxima as pessoas.</p>
-            <div className="mt-8 flex flex-wrap gap-3"><Link to="/pedidos" className="inline-flex items-center gap-2 border-b border-[#e5bd62] pb-2 text-[#e5bd62]">Conhecer o menu e pedir <ArrowRight size={17}/></Link></div>
+            <div className="mt-8 flex flex-wrap gap-3"><Link to="/pedidos" className="inline-flex items-center gap-2 border-b border-[#e5bd62] pb-2 text-[#e5bd62]">Conhecer o menu <ArrowRight size={17}/></Link></div>
           </div>
         </section>
 
@@ -81,7 +80,7 @@ function Home() {
               <p className="mb-4 text-xs font-semibold tracking-[0.35em]">O NOSSO CARDÁPIO</p>
               <h2 className="font-serif text-5xl leading-tight sm:text-6xl">Escolha o seu<br/><em>próximo sabor.</em></h2>
               <p className="mt-6 max-w-lg leading-7 text-[#03241c]/70">Hambúrgueres, grelhados, pizzas, pratos tradicionais, sandes e sobremesas. Entre diretamente no pedido, escolha os seus favoritos e envie a encomenda.</p>
-              <div className="mt-8 flex flex-wrap gap-3"><Link to="/pedidos" className="inline-flex items-center gap-2 rounded-full bg-[#03241c] px-6 py-3.5 font-semibold text-white">Pedir comida <ArrowRight size={18}/></Link></div>
+              <div className="mt-8 flex flex-wrap gap-3"><Link to="/pedidos" className="inline-flex items-center gap-2 rounded-full bg-[#03241c] px-6 py-3.5 font-semibold text-white">Menu <ArrowRight size={18}/></Link></div>
             </div>
             <div className="min-h-[360px] overflow-hidden"><img src={foodImage} alt="Prato servido em restaurante" className="h-full w-full object-cover" loading="lazy"/></div>
           </div>
@@ -91,7 +90,7 @@ function Home() {
           <p className="mb-4 text-xs tracking-[0.35em] text-[#e5bd62]">A SUA MESA ESPERA POR SI</p>
           <h2 className="font-serif text-5xl sm:text-6xl">Vamos tornar a próxima refeição <em className="text-[#e5bd62]">especial?</em></h2>
           <p className="mx-auto mt-5 max-w-2xl text-white/60">Faça o seu pedido ou reserve a sua mesa. Para informações rápidas, fale diretamente connosco pelo WhatsApp.</p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3"><Link to="/pedidos" className="inline-flex items-center gap-2 rounded-full bg-[#e5bd62] px-7 py-3.5 font-semibold text-[#03241c]">Pedir comida <ArrowRight size={18}/></Link><Link to="/reservas" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 font-semibold"><CalendarDays size={18}/> Reservar mesa</Link><a href="https://wa.me/244931243054" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 font-semibold"><MessageCircle size={18}/> WhatsApp</a></div>
+          <div className="mt-8 flex flex-wrap justify-center gap-3"><Link to="/pedidos" className="inline-flex items-center gap-2 rounded-full bg-[#e5bd62] px-7 py-3.5 font-semibold text-[#03241c]">Menu <ArrowRight size={18}/></Link><Link to="/reservas" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 font-semibold"><CalendarDays size={18}/> Reservar mesa</Link><a href="https://wa.me/244931243054" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/20 px-7 py-3.5 font-semibold"><MessageCircle size={18}/> WhatsApp</a></div>
         </section>
       </main>
 
