@@ -16,7 +16,7 @@ function CheckoutPage() {
   const [cart, setCart] = useState<CartLine[]>([]);
   const [hydrated, setHydrated] = useState(false);
   const [fulfilment, setFulfilment] = useState("entrega");
-  const [customer, setCustomer] = useState({ name: "", phone: "", address: "", time: "", notes: "" });
+  const [customer, setCustomer] = useState({ name: "", phone: "", address: "", time: "", table: "", notes: "" });
   const [status, setStatus] = useState("");
 
   useEffect(() => {
@@ -50,6 +50,7 @@ function CheckoutPage() {
       "", "CLIENTE", "Nome: " + customer.name, "Telefone/WhatsApp: " + customer.phone,
       "Modalidade: " + (fulfilment === "entrega" ? "Entrega ao domicílio" : "Consumir/levantar no restaurante"),
       fulfilment === "entrega" ? "Morada/localização: " + customer.address : "",
+      fulfilment === "restaurante" ? "Mesa: " + customer.table : "",
       fulfilment !== "entrega" && customer.time ? "Hora pretendida: " + customer.time : "",
       customer.notes ? "Observações: " + customer.notes : "",
       "", "PEDIDOS", ...lines, "", "Subtotal dos produtos: " + money(total),
@@ -97,7 +98,8 @@ function CheckoutPage() {
               <div className="form-grid">
                 <label className="form-field form-field--full"><span>Nome completo</span><input value={customer.name} onChange={e => setCustomer({ ...customer, name: e.target.value })} required autoComplete="name" placeholder="O seu nome"/></label>
                 <label className="form-field form-field--full"><span>Telefone / WhatsApp</span><input value={customer.phone} onChange={e => setCustomer({ ...customer, phone: e.target.value })} required type="tel" autoComplete="tel" placeholder="O seu contacto"/></label>
-                {fulfilment === "entrega" ? <label className="form-field form-field--full"><span>Morada / localização de entrega</span><textarea value={customer.address} onChange={e => setCustomer({ ...customer, address: e.target.value })} required rows={3} placeholder="Bairro, rua, referência ou localização"/></label> : <label className="form-field form-field--full"><span>Hora pretendida <small>(opcional)</small></span><input type="time" value={customer.time} onChange={e => setCustomer({ ...customer, time: e.target.value })}/></label>}
+                {fulfilment === "entrega" ? <label className="form-field form-field--full"><span>Morada / localização de entrega</span><textarea value={customer.address} onChange={e => setCustomer({ ...customer, address: e.target.value })} required rows={3} placeholder="Bairro, rua, referência ou localização"/></label> : <label className="form-field form-field--full"><span>Mesa</span><select value={customer.table} onChange={e => setCustomer({ ...customer, table: e.target.value })} required><option value="">Selecione a mesa</option>{Array.from({ length: 20 }, (_, index) => <option key={index + 1} value={String(index + 1)}>Mesa {index + 1}</option>)}</select></label>}
+                {fulfilment !== "entrega" && <label className="form-field form-field--full"><span>Hora pretendida <small>(opcional)</small></span><input type="time" value={customer.time} onChange={e => setCustomer({ ...customer, time: e.target.value })}/></label>}
                 <label className="form-field form-field--full"><span>Observações do pedido <small>(opcional)</small></span><textarea value={customer.notes} onChange={e => setCustomer({ ...customer, notes: e.target.value })} rows={2} placeholder="Instruções adicionais"/></label>
               </div>
 
