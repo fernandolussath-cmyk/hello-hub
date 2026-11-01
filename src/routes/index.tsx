@@ -12,7 +12,6 @@ import salaInterior1 from "../assets/sala-interior-1.jpg.asset.json";
 import terracoNoite2 from "../assets/terraco-noite-2.jpg.asset.json";
 import palhotaNoite from "../assets/palhota-noite.jpg.asset.json";
 import mesaDetalhe from "../assets/mesa-detalhe.jpg.asset.json";
-import palhotaNoite2 from "../assets/palhota-noite-2.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
