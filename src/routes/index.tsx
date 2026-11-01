@@ -58,7 +58,8 @@ function Home() {
       <main>
         <section id="inicio" className="relative flex min-h-[680px] items-end overflow-hidden pt-24 lg:min-h-[780px]">
           <img src={salaInteriorWide.url} alt="Sala principal do restaurante SULEIMAN" className="absolute inset-0 h-full w-full object-cover object-center" fetchPriority="high" />
-          <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-[#03241c] via-[#03241c]/70 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#03241c]/90 via-[#03241c]/45 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-[#03241c] via-[#03241c]/80 to-transparent" />
           <div className="relative mx-auto w-full max-w-7xl px-5 pb-16 lg:px-8 lg:pb-20">
             <div className="max-w-2xl">
               <p className="mb-4 flex items-center gap-3 text-xs font-medium tracking-[0.35em] text-[#e5bd62]"><span className="h-px w-10 bg-[#e5bd62]"/> BEM-VINDO AO SULEIMAN</p>
