@@ -1,49 +1,68 @@
-# SULEIMAN — Restaurante
+# SULEIMAN — Restaurant Website
 
-Website de apresentação do restaurante **SULEIMAN**, localizado na Rua Sagrada Esperança, Cuito, Bié, Angola.
+Responsive presentation website for **SULEIMAN**, a restaurant in Cuito, Bié, Angola.
 
-## O site inclui
+## Overview
 
-- Página responsiva com identidade visual editorial e navegação adaptada a telemóveis.
-- Secções de apresentação, sugestões de menu, experiência, galeria, reservas e localização.
-- Filtros de categoria no menu.
-- Formulário de pedido de reserva com validação dos campos.
-- Ligação para localização através do Google Maps.
-- Metadados SEO e Open Graph em português.
+The website is designed to provide a restaurant-focused digital presence, with information about the venue, menu suggestions, location and reservation contact workflow.
 
-## Configuração antes da publicação final
+## Features documented
 
-As informações do restaurante estão centralizadas em `src/config/restaurant.ts`.
+- Responsive layout with mobile-oriented navigation
+- Restaurant presentation and menu sections
+- Menu category filtering
+- Reservation form with field validation
+- Google Maps location link
+- SEO and Open Graph metadata in Portuguese
 
-- Confirmar a morada exata.
-- Adicionar o número oficial de WhatsApp em formato internacional, sem espaços, no campo `whatsappNumber`. Enquanto estiver vazio, o formulário informa o visitante de que o envio ainda não está configurado.
-- Substituir as sugestões ilustrativas do menu pelos pratos reais, preços e disponibilidade confirmados.
-- Substituir as fotografias ilustrativas por fotografias autorizadas do restaurante e dos seus pratos.
-- Confirmar o horário de funcionamento e adicionar os contactos oficiais.
+## Reservation workflow and limitations
 
-O formulário não armazena dados nem confirma automaticamente uma reserva. Quando o contacto de WhatsApp estiver configurado, prepara uma mensagem com os dados introduzidos para o visitante a enviar ao restaurante.
+The reservation form does **not** currently store reservation data or confirm reservations automatically. When a WhatsApp number is configured, it prepares a message for the visitor to send to the restaurant.
 
-## Desenvolvimento local
+## Configuration
 
-Requisitos: Node.js e Bun (ou npm).
+Restaurant information is centralized in `src/config/restaurant.ts`.
 
-```sh
-git clone https://github.com/fernandolussath-cmyk/hello-hub.git
-cd hello-hub
-bun install
-bun run dev
-```
+Before deployment:
 
-Para validar a compilação:
+- Confirm the restaurant's address.
+- Configure the official WhatsApp number in international format.
+- Replace illustrative menu items with confirmed dishes, prices and availability.
+- Replace illustrative photos with approved restaurant imagery.
+- Confirm opening hours and official contact details.
 
-```sh
-bun run build
-```
-
-## Tecnologias
+## Technology stack
 
 - React
 - TypeScript
 - TanStack Start / TanStack Router
 - Tailwind CSS 4
 - lucide-react
+
+## Run locally
+
+Prerequisites: Node.js and Bun (or npm, if supported by the project scripts).
+
+```bash
+git clone https://github.com/fernandolussath-cmyk/hello-hub.git
+cd hello-hub
+bun install
+bun run dev
+```
+
+Build validation:
+
+```bash
+bun run build
+```
+
+## Roadmap
+
+- [ ] Add screenshots and live demo
+- [ ] Confirm production restaurant content
+- [ ] Configure and test WhatsApp reservation handoff
+- [ ] Review accessibility and mobile performance
+
+---
+
+A restaurant web experience built with a modern web stack.
